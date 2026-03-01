@@ -17,33 +17,32 @@ open_letter_header: "खुला पत्र"
 open_letter_description: "एंड्रॉइड को एक मुक्त और खुला प्लेटफ़ॉर्म बनाए रखने के लिए आवाज़ उठाता एक खुला पत्र।"
 ---
 
-In August 2025, Google [announced](https://developer.android.com/developer-verification) that as of September 2026,
-it will no longer be possible to develop apps for the Android platform
-without first registering centrally with Google.
-This registration will involve:
+अगस्त 2025 में, गूगल ने [घोषणा](https://developer.android.com/developer-verification) की है कि सितंबर 2026 से,
+बिना गूगल के साथ केंद्रीय रूप से पंजीकरण किए एंड्राइड प्लेटफार्म के लिए एप डेवेलोप करना संभव नही होगा। 
+इस पंजीकरण में निम्नलिखित बातें शामिल होंगी:
 
-- Paying a fee to Google
+- गूगल को एक शुल्क का भुगतान करना
 {:.li-list .li-money}
-- Agreeing to Google's Terms and Conditions
+- गूगल की नियमों तथा शर्तों से सहमत होना
 {:.li-list .li-terms}
-- Providing government identification
+- सरकारी पहचान पत्र प्रदान करना
 {:.li-list .li-id}
-- Uploading evidence of the developer's private signing key
+- डेवलपर की निजी साइनिंग कुंजी का प्रमाण अपलोड करना
 {:.li-list .li-signing}
-- Listing all current and future application identifiers
+- सभी वर्तमान और भविष्य के एप्लिकेशन पहचानकर्ताओं की सूची प्रदान करना
 {:.li-list .li-appids}
 
-## What this means for your rights
+## आपके अधिकारों के लिए इसका क्या मतलब है?
 
-➤ You, **the consumer**, purchased your Android device believing in Google’s promise that it was an open computing platform and that you could run whatever software you choose on it. Instead, as of September 2026, they will be non-consensually pushing an update to your operating system that irrevocably blocks this right and leaves you at the mercy of their judgement over what software you are permitted to trust.
+➤ आप, **कंज्यूमर**, ने अपना एंड्राइड डिवाइस गूगल के इस वादे पर भरोसा करके खरीदा था कि यह एक ओपन कंप्यूटिंग प्लेटफॉर्म है और आप इस पर अपनी पसंद का कोई भी सॉफ्टवेयर चला सकते हैं। इसके बजाय, सितंबर 2026 से, वे बिना सहमति के आपके ऑपरेटिंग सिस्टम में एक ऐसा अपडेट डालेंगे जो इस अधिकार को हमेशा के लिए ब्लॉक कर देगा और आपको इस बात के लिए पूरी तरह उनके निर्णय पर निर्भर छोड़ देगा कि आपको किस सॉफ्टवेयर पर भरोसा करने की अनुमति है।
 
-➤ You, **the creator**, can no longer develop an app and share it directly with your friends, family, and community without first seeking Google’s approval. The promise of Android — and a marketing advantage it has used to distinguish itself against the iPhone — has always been that it is “open”. But Google clearly feels that they have enough of a lock on the Android ecosystem, along with sufficient regulatory capture, that they can now jettison this principle with prejudice and impunity.
+➤ आप, **क्रिएटर**, अब गूगल की मंज़ूरी लिए बिना कोई ऐप डेवलप करके सीधे अपने दोस्तों, परिवार और कम्युनिटी के साथ शेयर नहीं कर सकते। एंड्रॉइड का वादा — और एक ऐसा मार्केटिंग लाभ जिसके ज़रिए उसने खुद को iPhone से अलग दिखाया — हमेशा यह रहा है कि यह “ओपन” है। लेकिन अब स्पष्ट रूप से गूगल को लगता है कि एंड्रॉइड इकोसिस्टम पर उसकी पकड़ और नियामकीय प्रभाव इतना मज़बूत है कि वह इस सिद्धांत को बिना किसी हिचकिचाहट और बिना किसी परिणाम के त्याग सकता है।
 
-➤ You, **the state**, are ceding the rights of your citizens and your own digital sovereignty to a company with a track record of complying with the extrajudicial demands of authoritarian regimes to remove perfectly legal apps that they happen to dislike. The software that is critical to the running of your businesses and governments will be at the mercy of the opaque whims of a distant and unaccountable corporation.
+➤ आप, **सरकार**, अपने नागरिकों के अधिकारों और अपनी डिजिटल संप्रभुता को एक ऐसी कंपनी के हवाले कर रहे हैं, जिसका रिकॉर्ड यह दिखाता है कि वह अधिनायकवादी शासन की गैर-न्यायिक मांगों का पालन करते हुए पूरी तरह कानूनी ऐप्स को भी हटाने के लिए तैयार रही है, केवल इसलिए क्योंकि वे उन्हें किसी कारणवश नापसंद थे। आपके व्यवसायों और सरकारों के संचालन के लिए महत्वपूर्ण सॉफ्टवेयर एक दूरस्थ और जवाबदेही से परे कॉर्पोरेशन की अपारदर्शी मनमर्ज़ी के अधीन हो जाएगा।
 
 <div class="callout-warning">
 
-### Update: Google has **not** "backed down" from developer verification {#clarification}
+### अपडेट: गूगल डेवलपर वेरिफिकेशन से पीछे **नहीं** हटा है {#clarification}
 
 Contrary to a vague [mention](https://android-developers.googleblog.com/2025/11/android-developer-verification-early.html) of a possible "advanced flow" that may eventually allow "experienced users to accept the risks of installing software that isn't verified", Google's [description of the program](https://developer.android.com/developer-verification) continues to state plainly that:
 
